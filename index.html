@@ -12,7 +12,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -49,7 +48,6 @@
     h1, h2, h3, h4 {
       font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
     }
-    /* Subtle modal fade/scale animation */
     @keyframes modalIn {
       from { opacity: 0; transform: translateY(10px) scale(0.98); }
       to { opacity: 1; transform: translateY(0) scale(1); }
@@ -57,7 +55,6 @@
     .modal-animate {
       animation: modalIn 0.2s ease-out forwards;
     }
-    /* Clean custom scrollbar for modal */
     .modal-scroll::-webkit-scrollbar {
       width: 6px;
     }
@@ -73,10 +70,8 @@
   <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-sand">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20 gap-4">
-        <!-- Brand Logo -->
         <a href="#top" class="flex items-center gap-2.5 group shrink-0" aria-label="PawFrenchie Home">
           <div class="w-10 h-10 rounded-xl bg-terracotta text-white flex items-center justify-center shadow-sm group-hover:bg-amberwarm transition-colors">
-            <!-- Minimal Paw SVG Icon -->
             <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <circle cx="7.5" cy="8.5" r="2.1"/>
               <circle cx="12" cy="6.2" r="2.1"/>
@@ -92,7 +87,6 @@
           </div>
         </a>
 
-        <!-- Desktop Navigation -->
         <nav class="hidden lg:flex items-center gap-1" aria-label="Primary categories">
           <button data-nav-cat="Food & Treats" class="nav-cat-btn px-3.5 py-2 rounded-lg text-sm font-medium text-charcoal hover:bg-sand hover:text-terracotta transition-colors">Food &amp; Treats</button>
           <button data-nav-cat="Health & Care" class="nav-cat-btn px-3.5 py-2 rounded-lg text-sm font-medium text-charcoal hover:bg-sand hover:text-terracotta transition-colors">Health &amp; Care</button>
@@ -100,7 +94,6 @@
           <button data-nav-cat="Best Gear" class="nav-cat-btn px-3.5 py-2 rounded-lg text-sm font-medium text-charcoal hover:bg-sand hover:text-terracotta transition-colors">Best Gear</button>
         </nav>
 
-        <!-- Search Bar (Desktop) & Mobile Controls -->
         <div class="flex items-center gap-2">
           <div class="relative hidden sm:block">
             <input
@@ -115,7 +108,6 @@
             </svg>
           </div>
 
-          <!-- Mobile Hamburger Menu Button -->
           <button
             id="mobileMenuBtn"
             class="lg:hidden p-2.5 rounded-xl bg-white border border-sand text-charcoal hover:bg-sand transition-colors"
@@ -132,7 +124,6 @@
         </div>
       </div>
 
-      <!-- Mobile Dropdown Menu -->
       <div id="mobileMenu" class="hidden lg:hidden pb-4 pt-2 border-t border-sand space-y-2">
         <div class="relative sm:hidden mb-3">
           <input
@@ -161,7 +152,6 @@
     <section class="relative overflow-hidden py-12 sm:py-16 lg:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <!-- Left Column: Copy & CTAs -->
           <div class="lg:col-span-7 space-y-6">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sagelight text-sage text-xs font-semibold tracking-wide">
               <span class="w-2 h-2 rounded-full bg-sage"></span>
@@ -210,58 +200,46 @@
             </div>
           </div>
 
-          <!-- Right Column: Featured Visual Banner Card -->
           <div class="lg:col-span-5">
             <div class="relative bg-white rounded-3xl border border-sand p-6 sm:p-8 shadow-sm overflow-hidden">
-              <!-- Soft decorative background circles -->
               <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-cream"></div>
               <div class="absolute -bottom-10 -left-10 w-32 h-32 rounded-full bg-sagelight/70"></div>
 
               <div class="relative z-10 flex flex-col items-center text-center">
-                <!-- Cute Minimal French Bulldog Badge Illustration (SVG) -->
                 <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-cream border-4 border-sand flex items-center justify-center mb-5 shadow-inner">
                   <svg class="w-28 h-28 sm:w-32 sm:h-32" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="French Bulldog illustration">
-                    <!-- Left Bat Ear -->
                     <path d="M36 52C28 32 30 16 42 18C50 19 52 34 51 44" fill="#E8C9A9" stroke="#1F2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                     <path d="M39 46C34 32 36 23 42 24C46 25 47 34 46 41" fill="#D99B72"/>
-                    <!-- Right Bat Ear -->
                     <path d="M84 52C92 32 90 16 78 18C70 19 68 34 69 44" fill="#E8C9A9" stroke="#1F2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                     <path d="M81 46C86 32 84 23 78 24C74 25 73 34 74 41" fill="#D99B72"/>
-                    <!-- Head -->
                     <path d="M32 62C32 45 44 38 60 38C76 38 88 45 88 62C88 80 76 92 60 92C44 92 32 80 32 62Z" fill="#F3DEC6" stroke="#1F2937" stroke-width="3"/>
-                    <!-- Forehead wrinkles -->
                     <path d="M51 49C54 47 66 47 69 49" stroke="#C26D3A" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
                     <path d="M54 54C56 52.8 64 52.8 66 54" stroke="#C26D3A" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
-                    <!-- Eyes -->
                     <circle cx="46" cy="63" r="4.5" fill="#1F2937"/>
                     <circle cx="44.5" cy="61.5" r="1.4" fill="#FFFFFF"/>
                     <circle cx="74" cy="63" r="4.5" fill="#1F2937"/>
                     <circle cx="72.5" cy="61.5" r="1.4" fill="#FFFFFF"/>
-                    <!-- Muzzle / Cheeks -->
                     <ellipse cx="60" cy="76" rx="16" ry="11" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
-                    <!-- Nose -->
                     <path d="M54 71C54 68.5 66 68.5 66 71C66 74 62.5 76.5 60 76.5C57.5 76.5 54 74 54 71Z" fill="#1F2937"/>
-                    <!-- Cute smile -->
                     <path d="M60 76.5V80M60 80C57.5 82 54.5 81.5 53 79.5M60 80C62.5 82 65.5 81.5 67 79.5" stroke="#1F2937" stroke-width="2.2" stroke-linecap="round"/>
-                    <!-- Collar -->
                     <path d="M40 93C46 98 74 98 80 93" stroke="#C26D3A" stroke-width="6" stroke-linecap="round"/>
                     <circle cx="60" cy="100" r="5" fill="#D97706" stroke="#1F2937" stroke-width="2"/>
                   </svg>
                 </div>
 
-                <span class="text-xs font-bold uppercase tracking-widest text-terracotta mb-1.5">Editor's Top Pick</span>
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta mb-1.5">Publishing Hub</span>
                 <h2 class="text-lg font-bold text-charcoal mb-2 leading-snug">
-                  Best Dog Food for French Bulldogs With Sensitive Stomachs
+                  Ready for Your Standalone Frenchie Guides
                 </h2>
                 <p class="text-sm text-muted mb-5">
-                  Vet-reviewed limited-ingredient formulas that help calm gas, itching, and digestive upset.
+                  Upload HTML articles into <code class="text-charcoal font-mono">/articles/</code> and list them in <code class="text-charcoal font-mono">articles</code> below.
                 </p>
-                <button
-                  onclick="openArticleById(1)"
+                <a
+                  href="#latest-articles"
                   class="w-full py-2.5 px-4 rounded-xl bg-charcoal text-white text-sm font-semibold hover:bg-terracotta transition-colors"
                 >
-                  Read Featured Guide
-                </button>
+                  Go to Articles Section
+                </a>
               </div>
             </div>
           </div>
@@ -282,12 +260,11 @@
             onclick="setCategory('All')"
             class="text-sm font-semibold text-terracotta hover:underline self-start sm:self-auto"
           >
-            View all 6 guides →
+            View all guides →
           </button>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- Food & Treats -->
           <button
             onclick="setCategory('Food & Treats', true)"
             class="cat-card group text-left p-5 rounded-2xl bg-cream border border-sand hover:border-terracotta hover:shadow-md transition-all flex flex-col justify-between"
@@ -302,10 +279,9 @@
               <h3 class="font-bold text-base text-charcoal mb-1">Food &amp; Treats</h3>
               <p class="text-xs text-muted leading-relaxed">Safe fruits, kibble reviews, and sensitive stomach nutrition.</p>
             </div>
-            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage">2 guides</span>
+            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage" data-cat-count="Food & Treats">0 guides</span>
           </button>
 
-          <!-- Health & Care -->
           <button
             onclick="setCategory('Health & Care', true)"
             class="cat-card group text-left p-5 rounded-2xl bg-cream border border-sand hover:border-terracotta hover:shadow-md transition-all flex flex-col justify-between"
@@ -320,10 +296,9 @@
               <h3 class="font-bold text-base text-charcoal mb-1">Health &amp; Care</h3>
               <p class="text-xs text-muted leading-relaxed">Wrinkle cleaning, snoring, allergies, and daily routines.</p>
             </div>
-            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage">2 guides</span>
+            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage" data-cat-count="Health & Care">0 guides</span>
           </button>
 
-          <!-- Training -->
           <button
             onclick="setCategory('Training', true)"
             class="cat-card group text-left p-5 rounded-2xl bg-cream border border-sand hover:border-terracotta hover:shadow-md transition-all flex flex-col justify-between"
@@ -338,10 +313,9 @@
               <h3 class="font-bold text-base text-charcoal mb-1">Training</h3>
               <p class="text-xs text-muted leading-relaxed">Potty training schedules, crate tips, and polite leash habits.</p>
             </div>
-            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage">1 guide</span>
+            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage" data-cat-count="Training">0 guides</span>
           </button>
 
-          <!-- Best Gear -->
           <button
             onclick="setCategory('Best Gear', true)"
             class="cat-card group text-left p-5 rounded-2xl bg-cream border border-sand hover:border-terracotta hover:shadow-md transition-all flex flex-col justify-between"
@@ -356,7 +330,7 @@
               <h3 class="font-bold text-base text-charcoal mb-1">Best Gear</h3>
               <p class="text-xs text-muted leading-relaxed">No-pull harnesses, orthopedic beds, and everyday essentials.</p>
             </div>
-            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage">1 guide</span>
+            <span class="mt-4 inline-flex items-center text-xs font-semibold text-sage" data-cat-count="Best Gear">0 guides</span>
           </button>
         </div>
       </div>
@@ -368,10 +342,9 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
           <div>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-charcoal">Latest Frenchie Guides</h2>
-            <p class="text-sm text-muted mt-1" id="articlesCountLabel">Showing 6 of 6 practical articles</p>
+            <p class="text-sm text-muted mt-1" id="articlesCountLabel">0 articles published yet</p>
           </div>
 
-          <!-- Filter Pills -->
           <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter articles by category">
             <button onclick="setCategory('All')" data-pill-cat="All" class="pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-charcoal text-white transition-colors">All</button>
             <button onclick="setCategory('Food & Treats')" data-pill-cat="Food & Treats" class="pill-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white border border-sand text-charcoal hover:border-terracotta transition-colors">Food &amp; Treats</button>
@@ -381,15 +354,13 @@
           </div>
         </div>
 
-        <!-- Articles Container -->
-        <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Dynamically populated by JavaScript -->
-        </div>
+        <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
-        <!-- Empty State -->
-        <div id="noResultsState" class="hidden text-center py-16 bg-white rounded-3xl border border-sand mt-4">
-          <p class="text-lg font-bold text-charcoal mb-2">No matching guides found</p>
-          <p class="text-sm text-muted mb-5">Try a different keyword or reset the category filter.</p>
+        <div id="emptyArticlesState" class="text-center py-14 px-6 bg-white rounded-3xl border border-sand mt-2">
+          <p class="text-lg font-bold text-charcoal mb-2" id="emptyTitle">No articles published yet</p>
+          <p class="text-sm text-muted max-w-xl mx-auto mb-4" id="emptyDescription">
+            Upload your standalone HTML articles under <code class="text-charcoal font-mono">articles/</code> (for example: <code class="text-charcoal font-mono">articles/my-first-guide.html</code>) and add their entry inside the <code class="text-charcoal font-mono">articles</code> array in the script below.
+          </p>
           <button
             onclick="resetAllFilters()"
             class="px-5 py-2.5 rounded-xl bg-terracotta text-white text-sm font-semibold hover:bg-amberwarm transition-colors"
@@ -414,7 +385,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <!-- Product 1 -->
           <div class="bg-white rounded-2xl border border-sand p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
             <div>
               <div class="flex items-center justify-between mb-4">
@@ -441,7 +411,6 @@
             </a>
           </div>
 
-          <!-- Product 2 -->
           <div class="bg-white rounded-2xl border border-sand p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
             <div>
               <div class="flex items-center justify-between mb-4">
@@ -468,7 +437,6 @@
             </a>
           </div>
 
-          <!-- Product 3 -->
           <div class="bg-white rounded-2xl border border-sand p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
             <div>
               <div class="flex items-center justify-between mb-4">
@@ -542,7 +510,6 @@
   <footer class="bg-charcoal text-gray-300 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-8 border-b border-white/10">
-        <!-- Brand Info -->
         <div class="max-w-md">
           <div class="flex items-center gap-2.5 mb-3">
             <div class="w-8 h-8 rounded-lg bg-terracotta text-white flex items-center justify-center">
@@ -562,7 +529,6 @@
           </p>
         </div>
 
-        <!-- Legal Links (Clickable Modals) -->
         <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm">
           <button onclick="openLegalModal('about')" class="hover:text-white transition-colors">About Us</button>
           <button onclick="openLegalModal('contact')" class="hover:text-white transition-colors">Contact Us</button>
@@ -578,44 +544,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- ===================== ARTICLE READER MODAL ===================== -->
-  <div
-    id="articleModal"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/60 backdrop-blur-sm p-4"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modalArticleTitle"
-  >
-    <div class="modal-animate bg-white w-full max-w-3xl max-h-[90vh] rounded-3xl shadow-2xl border border-sand flex flex-col overflow-hidden">
-      <!-- Modal Header -->
-      <div class="flex items-center justify-between px-6 py-4 border-b border-sand bg-cream/60">
-        <div class="flex items-center gap-2.5">
-          <span id="modalArticleBadge" class="px-3 py-1 rounded-full text-xs font-semibold"></span>
-          <span id="modalArticleMeta" class="text-xs text-muted"></span>
-        </div>
-        <button
-          onclick="closeArticleModal()"
-          class="p-2 rounded-xl hover:bg-sand text-charcoal transition-colors"
-          aria-label="Close article"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-          </svg>
-        </button>
-      </div>
-
-      <!-- Modal Scrollable Body -->
-      <div class="p-6 sm:p-8 overflow-y-auto modal-scroll space-y-5">
-        <h2 id="modalArticleTitle" class="text-2xl sm:text-3xl font-extrabold text-charcoal leading-tight"></h2>
-        <div id="modalArticleContent" class="space-y-4 text-charcoal/90 leading-relaxed text-[15px]"></div>
-
-        <div class="mt-6 p-4 rounded-2xl bg-cream border border-sand text-xs text-muted">
-          <strong class="text-charcoal">Friendly Reminder:</strong> Content on PawFrenchie.com is for informational purposes only and does not replace professional veterinary advice. Always consult your U.S.-licensed veterinarian before changing your dog's diet or care routine.
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ===================== LEGAL INFO MODAL ===================== -->
   <div
@@ -644,127 +572,19 @@
 
   <!-- ===================== APPLICATION JAVASCRIPT ===================== -->
   <script>
-    // Article dataset tailored for U.S. French Bulldog owners
-    const articles = [
-      {
-        id: 1,
-        title: "Best Dog Food for French Bulldogs With Sensitive Stomachs",
-        category: "Food & Treats",
-        readTime: "6 min read",
-        date: "Updated Dec 2026",
-        excerpt: "Discover gentle, limited-ingredient formulas that help reduce gas, loose stools, and skin flare-ups in French Bulldogs.",
-        badgeClass: "bg-terracotta/10 text-terracotta",
-        content: `
-          <p>French Bulldogs are famous for their big personalities—and notoriously sensitive digestive systems. If your Frenchie struggles with frequent gas, soft stools, or itchy paws, switching to a simple, easily digestible diet can make a noticeable difference within two to three weeks.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">What to Look For on the Label</h3>
-          <ul class="list-disc pl-5 space-y-1.5">
-            <li><strong>Single animal protein source:</strong> Salmon, turkey, or lamb are often gentler than chicken or beef for allergy-prone Frenchies.</li>
-            <li><strong>Prebiotics &amp; probiotics:</strong> Ingredients like chicory root or live cultures support gut balance.</li>
-            <li><strong>Moderate fat content:</strong> Too much fat can trigger digestive upset in small brachycephalic breeds.</li>
-          </ul>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Transition Slowly</h3>
-          <p>Always mix the new kibble with the old food over 7 to 10 days (starting at 25% new food) so your dog's stomach has time to adjust smoothly without diarrhea or refusal to eat.</p>
-        `
-      },
-      {
-        id: 2,
-        title: "Can French Bulldogs Eat Bananas? Safe Amounts & Tips",
-        category: "Food & Treats",
-        readTime: "4 min read",
-        date: "Updated Dec 2026",
-        excerpt: "Yes, bananas are a healthy low-calorie treat in moderation. Here is the exact serving size for adult Frenchies and puppies.",
-        badgeClass: "bg-terracotta/10 text-terracotta",
-        content: `
-          <p><strong>Yes, French Bulldogs can safely eat bananas</strong> in small, occasional portions. They are packed with potassium, vitamin B6, and vitamin C—and they are gentle on most stomachs.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Safe Serving Size</h3>
-          <p>Because bananas contain natural sugar, treats should never make up more than 10% of your Frenchie's daily calories. For an average adult French Bulldog (20–28 lbs), <strong>two to three small slices</strong> a few times a week is plenty.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Easy Serving Ideas</h3>
-          <ul class="list-disc pl-5 space-y-1.5">
-            <li>Peel completely and slice into bite-sized coins.</li>
-            <li>Freeze slices for a cooling summer snack on warm days.</li>
-            <li>Mash a tiny bit onto a lick mat to keep your pup calmly occupied.</li>
-          </ul>
-        `
-      },
-      {
-        id: 3,
-        title: "How to Clean French Bulldog Wrinkles Without Irritating Their Skin",
-        category: "Health & Care",
-        readTime: "5 min read",
-        date: "Updated Dec 2026",
-        excerpt: "A gentle 3-step daily wipe routine to prevent odor, moisture buildup, and redness inside your Frenchie's facial folds.",
-        badgeClass: "bg-sagelight text-sage",
-        content: `
-          <p>Those adorable facial folds are part of what makes a French Bulldog irresistible, but they can easily trap food crumbs, tears, and moisture. Without quick regular cleaning, yeast and bacteria can cause redness or an unpleasant smell.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Simple 3-Step Routine</h3>
-          <ol class="list-decimal pl-5 space-y-1.5">
-            <li><strong>Gently wipe:</strong> Use a fragrance-free, alcohol-free pet wipe to lift debris from inside each fold.</li>
-            <li><strong>Dry thoroughly:</strong> Pat the fold completely dry with a soft microfiber cloth—this is the most important step.</li>
-            <li><strong>Protect if needed:</strong> Apply a light layer of vet-approved wrinkle balm if skin looks dry or chaffed.</li>
-          </ol>
-          <p>Aim to check and clean the folds every day or two, especially after messy meals or outdoor play.</p>
-        `
-      },
-      {
-        id: 4,
-        title: "How to Potty Train a French Bulldog Puppy in 7 Days",
-        category: "Training",
-        readTime: "7 min read",
-        date: "Updated Dec 2026",
-        excerpt: "Frenchies are smart but stubborn. Use this positive, consistent schedule to build reliable outdoor potty habits fast.",
-        badgeClass: "bg-amberwarm/10 text-amberwarm",
-        content: `
-          <p>French Bulldog puppies respond best to predictable routines and immediate praise. While every puppy learns at their own pace, sticking to a tight schedule for 7 straight days sets a rock-solid foundation.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">The Golden Potty Times</h3>
-          <ul class="list-disc pl-5 space-y-1.5">
-            <li>Immediately after waking up from a nap</li>
-            <li>10–15 minutes after eating or drinking water</li>
-            <li>Right after an energetic play session</li>
-            <li>One last calm trip outside right before bedtime</li>
-          </ul>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Reward Quickly</h3>
-          <p>Bring tiny, high-value treats with you outside. The second your puppy finishes going potty outdoors, praise warmly and offer a treat. Never punish accidents indoors—just clean thoroughly with an enzymatic cleaner so the scent is completely gone.</p>
-        `
-      },
-      {
-        id: 5,
-        title: "Best Harness for French Bulldogs That Won’t Choke Them",
-        category: "Best Gear",
-        readTime: "5 min read",
-        date: "Updated Dec 2026",
-        excerpt: "Why collars aren't ideal for walks and what harness shape protects your Frenchie's neck and airway comfortably.",
-        badgeClass: "bg-charcoal/10 text-charcoal",
-        content: `
-          <p>Because French Bulldogs are a flat-faced (brachycephalic) breed with shorter airways, walking them on a standard neck collar can cause coughing, gagging, and unnecessary throat pressure.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">Must-Have Harness Features</h3>
-          <ul class="list-disc pl-5 space-y-1.5">
-            <li><strong>Y-shaped chest panel:</strong> Keeps pressure off the windpipe and allows full shoulder movement.</li>
-            <li><strong>Front D-ring clip:</strong> Helps gently redirect pullers without hurting their neck.</li>
-            <li><strong>Breathable padded mesh:</strong> Prevents overheating and chafing under the armpits during U.S. summers.</li>
-          </ul>
-          <p>Always measure both the widest part of your Frenchie's chest and their neck before ordering—the two-finger rule ensures a snug, safe fit.</p>
-        `
-      },
-      {
-        id: 6,
-        title: "Why Do French Bulldogs Snore So Much? (And When to Call the Vet)",
-        category: "Health & Care",
-        readTime: "5 min read",
-        date: "Updated Dec 2026",
-        excerpt: "Most Frenchie snoring is completely normal, but certain warning signs mean it's time for a quick checkup with your vet.",
-        badgeClass: "bg-sagelight text-sage",
-        content: `
-          <p>If your French Bulldog sounds like a tiny freight train during naps, you are not alone! Their shorter muzzle and narrower nasal passages naturally make breathing noisier while relaxed or sleeping flat on their back.</p>
-          <h3 class="text-lg font-bold text-charcoal pt-2">When to Check With Your Veterinarian</h3>
-          <ul class="list-disc pl-5 space-y-1.5">
-            <li>Snoring suddenly gets much louder or sounds labored while awake.</li>
-            <li>Gums or tongue look pale, bluish, or purple after mild play.</li>
-            <li>Frequent gagging, choking, or collapsing during warm weather.</li>
-          </ul>
-          <p>Keeping your Frenchie at a healthy weight, running a cool room fan at night, and avoiding midday heat will help them breathe easier all year long.</p>
-        `
-      }
-    ];
+    // Add your standalone HTML articles here as you upload them to /articles/
+    // Example:
+    // {
+    //   id: 1,
+    //   url: "./articles/my-first-guide.html",
+    //   title: "Your Article Title",
+    //   category: "Food & Treats",
+    //   readTime: "5 min read",
+    //   date: "Dec 2026",
+    //   excerpt: "Short summary shown on the homepage card.",
+    //   badgeClass: "bg-terracotta/10 text-terracotta"
+    // }
+    const articles = [];
 
     const legalContent = {
       about: {
@@ -809,10 +629,20 @@
     let activeCategory = 'All';
     let searchQuery = '';
 
-    // Render articles grid
+    function updateCategoryCounts() {
+      const cats = ['Food & Treats', 'Health & Care', 'Training', 'Best Gear'];
+      cats.forEach(cat => {
+        const count = articles.filter(a => a.category === cat).length;
+        const el = document.querySelector(`[data-cat-count="${cat}"]`);
+        if (el) el.textContent = `${count} ${count === 1 ? 'guide' : 'guides'}`;
+      });
+    }
+
     function renderArticles() {
       const grid = document.getElementById('articlesGrid');
-      const noResults = document.getElementById('noResultsState');
+      const emptyState = document.getElementById('emptyArticlesState');
+      const emptyTitle = document.getElementById('emptyTitle');
+      const emptyDescription = document.getElementById('emptyDescription');
       const countLabel = document.getElementById('articlesCountLabel');
 
       const filtered = articles.filter(article => {
@@ -825,27 +655,39 @@
         return matchesCat && matchesSearch;
       });
 
-      countLabel.textContent = `Showing ${filtered.length} of ${articles.length} practical articles` +
-        (activeCategory !== 'All' ? ` in "${activeCategory}"` : '');
+      if (articles.length === 0) {
+        countLabel.textContent = '0 articles published yet';
+      } else {
+        countLabel.textContent = `Showing ${filtered.length} of ${articles.length} practical articles` +
+          (activeCategory !== 'All' ? ` in "${activeCategory}"` : '');
+      }
 
       if (filtered.length === 0) {
         grid.innerHTML = '';
-        noResults.classList.remove('hidden');
+        emptyState.classList.remove('hidden');
+
+        if (articles.length === 0) {
+          emptyTitle.textContent = 'No articles published yet';
+          emptyDescription.innerHTML = 'Upload your standalone HTML articles under <code class="text-charcoal font-mono">articles/</code> (for example: <code class="text-charcoal font-mono">articles/my-first-guide.html</code>) and add their entry inside the <code class="text-charcoal font-mono">articles</code> array in the script below.';
+        } else {
+          emptyTitle.textContent = 'No matching guides found';
+          emptyDescription.textContent = 'Try a different keyword or reset the category filter.';
+        }
         return;
       }
 
-      noResults.classList.add('hidden');
+      emptyState.classList.add('hidden');
       grid.innerHTML = filtered.map(article => `
-        <article
-          onclick="openArticleById(${article.id})"
-          class="group cursor-pointer bg-white rounded-2xl border border-sand p-6 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-terracotta/50 transition-all hover:-translate-y-0.5"
+        <a
+          href="${article.url}"
+          class="group bg-white rounded-2xl border border-sand p-6 flex flex-col justify-between shadow-sm hover:shadow-md hover:border-terracotta/50 transition-all hover:-translate-y-0.5"
         >
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-3 py-1 rounded-full text-xs font-semibold ${article.badgeClass}">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold ${article.badgeClass || 'bg-cream text-charcoal'}">
                 ${article.category}
               </span>
-              <span class="text-xs text-muted">${article.readTime}</span>
+              <span class="text-xs text-muted">${article.readTime || ''}</span>
             </div>
             <h3 class="font-bold text-lg text-charcoal group-hover:text-terracotta transition-colors leading-snug mb-2.5">
               ${article.title}
@@ -855,7 +697,7 @@
             </p>
           </div>
           <div class="flex items-center justify-between pt-4 border-t border-sand/80 text-xs font-semibold">
-            <span class="text-muted font-medium">${article.date}</span>
+            <span class="text-muted font-medium">${article.date || ''}</span>
             <span class="text-terracotta group-hover:translate-x-1 transition-transform inline-flex items-center gap-1">
               Read Guide
               <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -863,11 +705,10 @@
               </svg>
             </span>
           </div>
-        </article>
+        </a>
       `).join('');
     }
 
-    // Update category filter & pill styling
     function setCategory(cat, scrollToSection = false) {
       activeCategory = cat;
       document.querySelectorAll('.pill-btn').forEach(btn => {
@@ -890,31 +731,6 @@
       setCategory('All');
     }
 
-    // Open Article Modal
-    function openArticleById(id) {
-      const article = articles.find(a => a.id === id);
-      if (!article) return;
-
-      document.getElementById('modalArticleBadge').textContent = article.category;
-      document.getElementById('modalArticleBadge').className = `px-3 py-1 rounded-full text-xs font-semibold ${article.badgeClass}`;
-      document.getElementById('modalArticleMeta').textContent = `${article.readTime} · ${article.date}`;
-      document.getElementById('modalArticleTitle').textContent = article.title;
-      document.getElementById('modalArticleContent').innerHTML = article.content;
-
-      const modal = document.getElementById('articleModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeArticleModal() {
-      const modal = document.getElementById('articleModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    // Open Legal Modal
     function openLegalModal(type) {
       const data = legalContent[type];
       if (!data) return;
@@ -935,26 +751,17 @@
       document.body.style.overflow = '';
     }
 
-    // Close modals when clicking backdrop or pressing Escape
-    document.getElementById('articleModal').addEventListener('click', (e) => {
-      if (e.target.id === 'articleModal') closeArticleModal();
-    });
     document.getElementById('legalModal').addEventListener('click', (e) => {
       if (e.target.id === 'legalModal') closeLegalModal();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeArticleModal();
-        closeLegalModal();
-      }
+      if (e.key === 'Escape') closeLegalModal();
     });
 
-    // Header navigation links
     document.querySelectorAll('.nav-cat-btn').forEach(btn => {
       btn.addEventListener('click', () => setCategory(btn.dataset.navCat, true));
     });
 
-    // Mobile menu toggle & links
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const hamburgerIcon = document.getElementById('hamburgerIcon');
@@ -976,7 +783,6 @@
       });
     });
 
-    // Sync desktop & mobile search inputs
     function handleSearch(val) {
       searchQuery = val;
       document.getElementById('headerSearchInput').value = val;
@@ -986,7 +792,6 @@
     document.getElementById('headerSearchInput').addEventListener('input', (e) => handleSearch(e.target.value));
     document.getElementById('mobileSearchInput').addEventListener('input', (e) => handleSearch(e.target.value));
 
-    // Newsletter signup feedback
     document.getElementById('newsletterForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const emailInput = document.getElementById('newsletterEmail');
@@ -996,7 +801,7 @@
       }
     });
 
-    // Initial render
+    updateCategoryCounts();
     renderArticles();
   </script>
 </body>
